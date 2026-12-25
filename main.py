@@ -11,7 +11,7 @@ def main() -> None:
     target = out / "entry.txt"
     target.write_text(LINE + "\n", encoding="utf-8")
     target.chmod(0o644)
-    print(LINE)
+    print(LINE.strip())
 
 if __name__ == "__main__":
     main()
